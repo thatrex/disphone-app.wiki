@@ -46,7 +46,7 @@ _the ideal choice, perfect for dialling everywhere_
 ✔ No need to toggle your mute if you are already in a voice channel when starting the bot.  
 ❌ Setup is somewhat complicated.  
 ❌ Instructions require a non mobile device to follow.  
-❌ Automated User Accounts AKA Self Bots are forbidden by Discord "[and can result in an account termination if found.](https://support.discord.com/hc/en-us/articles/115002192352-Automated-user-accounts-self-bots)"
+❌ Automated user accounts AKA self bots are forbidden by Discord "[and can result in an account termination if found.](https://support.discord.com/hc/en-us/articles/115002192352-Automated-user-accounts-self-bots)"
 
 ## Acquiring Your User ID
 
