@@ -1,4 +1,4 @@
-This page goes over how to acquire the details you need to use the DisPhones Discord bot feature. Before you start checkout the differences between a Discord [bot](#Discord-Bot-Dialler) and [user](#Discord-User-Dialler) dialler.
+This page goes over how to acquire the details you need to use DisPhones Discord bot feature. Before you start checkout the differences between a Discord [bot](#Discord-Bot-Dialler) and [user](#Discord-User-Dialler) dialler.
 
 # Discord (Bot) Dialler
 
