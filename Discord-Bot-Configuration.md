@@ -32,7 +32,7 @@ As you are using a bot account you can use your Discord username instead.
 3. Scroll down to **Application ID** and click **Copy**.
 4. Replace `REPLACE_THIS_WITH_APPLICATION_ID` with the copied ID.
     ```
-    https://discord.com/api/oauth2/authorize?client_id=REPLACE_THIS_WITH_APPLICATION_ID&permissions=0&scope=bot%20applications.command
+    https://discord.com/oauth2/authorize?client_id=REPLACE_THIS_WITH_APPLICATION_ID&permissions=0&scope=bot
     ```
 5. You now have the bot invite link.
 
