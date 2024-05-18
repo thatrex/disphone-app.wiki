@@ -1,5 +1,3 @@
-# Softphone
-
 > [!WARNING]  
 > **Hardened browsers are known to cause issues!** Please use DisPhone vanilla [Firefox](https://www.mozilla.org/en-US/firefox/new/) or [Chrome](https://www.google.com/chrome/).
 

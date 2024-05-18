@@ -87,7 +87,7 @@ _the ideal choice, perfect for dialling everywhere_
 </details>
 
 <details>
-<summary><b>Screenshot: FireFox</b></summary>
+<summary><b>Screenshot: Firefox</b></summary>
 
 [[_Images/acquire_account_token_firefox.png]]
 

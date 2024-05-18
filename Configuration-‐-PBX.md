@@ -1,7 +1,7 @@
 > [!NOTE]  
 > **If you don't manage a PBX you should ignore this page.**
 
-This page will go over how to setup a WebRTC extension / device that can be used with DisPhone (and other WebRTC softphones.)
+This page goes over how to setup a WebRTC extension / device that can be used with DisPhone (and other WebRTC softphones.)
 
 # [FreePBX](https://freepbx.org/)
 
