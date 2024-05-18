@@ -1,5 +1,9 @@
 # Softphone
 
-Looking to setup DisPhone's bot feature? Checkout [Discord Bot Configuration](Discord-Bot-Configuration).
+> [!WARNING]  
+> **Hardened browsers are known to cause issues!** Please use DisPhone vanilla [Firefox](https://www.mozilla.org/en-US/firefox/new/) or [Chrome](https://www.google.com/chrome/).
 
-You will need to contact your PBX admin to set you up. You will need a WebRTC compatible extension / device as standard SIP account will not work.
+> [!IMPORTANT]  
+> **Normal SIP credentials** (like used with [microsip](https://www.microsip.org/) and most other softphones) **will not work with DisPhone!**
+
+Contact your PBX Administrator to set you up with a WebRTC extension. [Instructions on setting up WebRTC extensions can be found here](PBX-Configuration).

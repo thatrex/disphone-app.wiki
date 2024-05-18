@@ -1,4 +1,4 @@
-This page goes over how to acquire the details you need to use DisPhones Discord bot feature. Before you start checkout the differences between a Discord [bot](#Discord-Bot-Dialler) and [user](#Discord-User-Dialler) dialler.
+This page goes over how to acquire the details you need to use DisPhone's Discord Dialler Bot feature. Before you start checkout the differences between a Discord [bot](#Discord-Bot-Dialler) and [user](#Discord-User-Dialler) dialler.
 
 # Discord (Bot) Dialler
 
@@ -14,7 +14,7 @@ _the safe choice, perfect if you only dial in servers you're admin on_
 
 ## Acquiring Your User ID
 
-As you are using a bot account you can use your Discord username instead.
+As you are using a bot account you can use your Discord Username. **Not Display or Nickname!**
 
 ## Acquiring Bot Account Token
 
@@ -57,18 +57,38 @@ _the ideal choice, perfect for dialling everywhere_
 
 ## Acquiring User Account Token
 
-⚠ **AN ACCOUNT TOKEN GIVES FULL CONTROL OF THE ACCOUNT!**  
-⚠ Should you accidentally leak a token it can be reset by changing the associated accounts password.
+> [!CAUTION]  
+> **AN ACCOUNT TOKEN GIVES FULL CONTROL OF THE ACCOUNT!**  
+> Should you accidentally leak a token it can be reset by changing the associated accounts password.
 
-**Screenshots:** [Chrome](_Images/acquire_account_token_chrome.png) • [FireFox](_Images/acquire_account_token_firefox.png)
+<details open>
+<summary><b>Instructions</b></summary>
+
+**_Accompanying screenshots found below._**
 
 1. Using a desktop web browser, login to the alt account you want to use. Make one if you don't have.
-2. Once logged in, open the browser dev tools by pressing `ctrl + shift + I`.
+2. Once logged in, open the browser dev tools by pressing <kbd>CTRL</kbd> + <kbd>SHIFT</kbd> + <kbd>I</kbd>.
 3. In the dev tools tab bar select **Networking**.
-4. Click on the clear button.
+4. Click the clear button.
 5. From the account, send a message in discord.
-6. Locate and select an item in the table with the name `messages`.
+6. Locate and select an item in the table with the name **messages**.
 7. A new panel should now be open, in that panel make sure you are in the **Headers** tab.
 8. Scroll down until you see **Request Headers**.
 9. Further scroll down until you get to **Authorization**. Select and copy the value.
 10. If you followed these steps correctly you now have the account token!
+
+</details>
+
+<details>
+<summary><b>Screenshot: Chrome</b></summary>
+
+[[_Images/acquire_account_token_chrome.png]]
+
+</details>
+
+<details>
+<summary><b>Screenshot: FireFox</b></summary>
+
+[[_Images/acquire_account_token_firefox.png]]
+
+</details>
