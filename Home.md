@@ -4,8 +4,8 @@ Welcome to the [DisPhone.com](https://disphone.com) wiki.
 
 **... too lazy to [RTFM](https://en.wikipedia.org/wiki/RTFM).** DisPhone is not for you.  
 **... new here.** Be sure to read the [FAQ](#faq)!  
-**... looking to get setup.** Checkout [Softphone Configuration](Softphone-Configuration).  
-**... a PBX Admin.** Checkout [PBX Configuration](PBX-Configuration).
+**... looking to get setup.** Checkout [Softphone Configuration](Configuration-‐-Softphone).  
+**... a PBX Admin.** Checkout [PBX Configuration](Configuration-‐-PBX).
 
 # FAQ
 
