@@ -8,7 +8,7 @@ This page goes over how to setup a WebRTC extension/device that can be used with
 ## Method 1: Per Extension Configuration
 
 > [!TIP]  
-> **You probably want to use [Method 2](#method-2-use-ucp-phone-extensions)** for anything more than a test extension.
+> **You probably want to use [Method 2](#method-2-use-ucp-phone-extensions) for anything more than a test extension.**
 
 [Integration guide for FreePBX v15](https://webrtcclient.com/integrations-guides/integration-guide-for-freepbx/) (instructions applicable for v16)
 
@@ -16,7 +16,7 @@ This page goes over how to setup a WebRTC extension/device that can be used with
 
 This method utilises the FreePBX's UCP phone feature to generate preconfigured WebRTC sister extensions for all users with a linked extension.
 
-### Enabling UCP Phone for all Users
+### Enabling UCP Phone For All Users
 
 <details>
 <summary><b>Instructions</b></summary>
@@ -34,14 +34,14 @@ This method utilises the FreePBX's UCP phone feature to generate preconfigured W
 </details>
 
 <details>
-<summary><b>Screenshot:</b> Steps 1-3</summary>
+<summary><b>Screenshot:</b> Steps 1 to 3</summary>
 
 [[_Images/enabling_ucp_phone_for_all_users_1.png]]
 
 </details>
 
 <details>
-<summary><b>Screenshot:</b> Steps 4-7</summary>
+<summary><b>Screenshot:</b> Steps 4 to 7</summary>
 
 [[_Images/enabling_ucp_phone_for_all_users_2.png]]
 
@@ -50,7 +50,7 @@ This method utilises the FreePBX's UCP phone feature to generate preconfigured W
 ### Acquiring WebRTC Sister Extension Secret
 
 > [!WARNING]  
-> **Modifying the sister extension beyond changing the Secret and Display Name will likely cause issue.** All changes should be made to the main extension.
+> **Modifying the sister extension beyond changing the Secret and Display Name will likely cause issues.** All changes should be made to the main extension.
 
 <details>
 <summary><b>Instructions</b></summary>
