@@ -3,9 +3,9 @@ Welcome to the [DisPhone.com](https://disphone.com) wiki.
 # I am ...
 
 **... too lazy to [RTFM](https://en.wikipedia.org/wiki/RTFM).** DisPhone is not for you.  
-**... new here.** Be sure to read the [FAQ](#faq)!  
-**... looking to get setup.** Checkout [Softphone Configuration](Configuration-‐-Softphone).  
-**... a PBX Admin.** Checkout [PBX Configuration](Configuration-‐-PBX).
+**... new here.** [Be sure to read the FAQ](#faq)!  
+**... looking to get setup.** [Checkout softphone configuration](Configuration-‐-Softphone).  
+**... a PBX Admin.** [Find out how to configure your PBX for WebRTC](Configuration-‐-PBX).
 
 # FAQ
 
@@ -16,7 +16,7 @@ Welcome to the [DisPhone.com](https://disphone.com) wiki.
 **A:** Cross Platform; Fancy UI; Convenient Discord Dialling
 
 **Q:** Why Not Use DisPhone?  
-**A:** Incompatible with standard SIP; No native app; No click-to-dial; Not yet feature full
+**A:** No Native App; No Click-To-Dial; Not Yet Feature Full
 
 **Q:** Can I use DisPhone?  
 **A:** Only if you have access to a PBX or the ability to build one yourself.

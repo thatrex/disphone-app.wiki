@@ -1,4 +1,4 @@
-This page goes over how to acquire the details you need to use DisPhone's Discord Dialler Bot feature. Before you start checkout the differences between a Discord [bot](#Discord-Bot-Dialler) and [user](#Discord-User-Dialler) dialler.
+This page goes over how to acquire the details you need to use DisPhone's Discord Dialler Bot feature. Before you start checkout the differences between a Discord [bot](#discord-bot-dialler) and [user](#discord-user-dialler) dialler.
 
 # Discord (Bot) Dialler
 
@@ -50,10 +50,10 @@ _the ideal choice, perfect for dialling everywhere_
 
 ## Acquiring Your User ID
 
-1. Go to your Discord settings.
-2. Under **App Settings** click **Advanced**.
-3. Under **Advanced** enable **Developer Mode**.
-4. You can now right click on your profile and click on **Copy User ID**.
+Please refer to the following from Discord's support article:
+
+1. [How to Enable Developer Mode](https://support.discord.com/hc/en-us/articles/206346498#h_01HRSTXPS5CRSRTWYCGPHZQ37H)
+2. [How to find a User ID number](https://support.discord.com/hc/en-us/articles/206346498#h_01HRSTXPS5H5D7JBY2QKKPVKNA)
 
 ## Acquiring User Account Token
 
@@ -80,14 +80,14 @@ _the ideal choice, perfect for dialling everywhere_
 </details>
 
 <details>
-<summary><b>Screenshot: Chrome</b></summary>
+<summary><b>Screenshot:</b> Chrome</summary>
 
 [[_Images/acquire_account_token_chrome.png]]
 
 </details>
 
 <details>
-<summary><b>Screenshot: Firefox</b></summary>
+<summary><b>Screenshot:</b> Firefox</summary>
 
 [[_Images/acquire_account_token_firefox.png]]
 

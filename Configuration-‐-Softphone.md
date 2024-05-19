@@ -4,4 +4,4 @@
 > [!IMPORTANT]  
 > **Normal SIP credentials** (like used with [microsip](https://www.microsip.org/) and most other softphones) **will not work with DisPhone!**
 
-Contact your PBX Administrator to set you up with a WebRTC extension. [Instructions on setting up WebRTC extensions can be found here](PBX-Configuration).
+Contact your PBX Administrator to set you up with a WebRTC extension. [Instructions on setting up WebRTC extensions can be found here](Configuration-‐-PBX.md).
