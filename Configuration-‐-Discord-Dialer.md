@@ -37,7 +37,7 @@ Please refer to the following from Discord's support article:
 2. Once logged in, open the browser dev tools by pressing <kbd>CTRL</kbd> + <kbd>SHIFT</kbd> + <kbd>I</kbd>.
 3. In the dev tools tab bar select **Console**.
 4. **(Chrome Only)** Type `allow pasting` in the console then press enter.
-5. Copy and past the following into the console then press enter.
+5. Copy and paste the following into the console then press enter.
     ```js
     // https://github.com/NotNexuss/Get-Discord-Token
     console.log((webpackChunkdiscord_app.push([[''],{},e=>{m=[];for(let c in e.c)m.push(e.c[c])}]),m).find(m=>m?.exports?.default?.getToken!==void 0).exports.default.getToken())

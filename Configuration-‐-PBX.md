@@ -63,7 +63,7 @@ This is so your users won't need to manually set their Voicemail Number.
 
 1. Goto **Admin > Config Edit**.
 2. Locate `pjsip_custom_post.conf`.
-3. Copy and past `default_voicemail_extension=*97` into the file.
+3. Copy and paste `default_voicemail_extension=*97` into the file.
 4. Save file and Apply Config.
 
 </details>
