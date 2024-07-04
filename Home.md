@@ -1,19 +1,17 @@
 Welcome to the [DisPhone.com](https://disphone.com) wiki.
 
-# I am ...
-
-**... too lazy to [RTFM](https://en.wikipedia.org/wiki/RTFM).** DisPhone is not for you.  
-**... new here.** [Be sure to read the FAQ](#faq)!  
-**... looking to get setup.** [Checkout softphone configuration](Configuration-‐-Softphone).  
-**... a PBX Admin.** [Find out how to configure your PBX for WebRTC](Configuration-‐-PBX).
+[[images/disphone_preview.png]]
 
 # FAQ
 
 **Q:** What is DisPhone?  
 **A:** A browser ([WebRTC](https://en.wikipedia.org/wiki/WebRTC)) [softphone](https://en.wikipedia.org/wiki/Softphone) with [Discord](https://discord.com)\* integration.
 
+**Q:** What do you mean Discord integration?  
+**A:** DisPhone has a custom built Discord client that allows user & bot accounts to be controlled via the browser. [Find out more here.](Usage-‐-Discord-Dialer)
+
 **Q:** Why Use DisPhone?  
-**A:** Cross Platform; Fancy UI; Convenient Discord Dialling
+**A:** Cross Platform; Fancy UI; [Convenient Discord dialing](Usage-‐-Discord-Dialer)
 
 **Q:** Why Not Use DisPhone?  
 **A:** No Native App; No Click-To-Dial; Not Yet Feature Full
@@ -21,13 +19,10 @@ Welcome to the [DisPhone.com](https://disphone.com) wiki.
 **Q:** Can I use DisPhone?  
 **A:** Only if you have access to a PBX or the ability to build one yourself.
 
-**Q:** What do you mean by Discord integration?  
-**A:** DisPhone has a custom built Discord client that allows bot & user accounts to be controlled via the browser.
-
 **Q:** Can I install DisPhone?  
-**A:** Not yet, however [PWA](https://developer.mozilla.org/en-US/docs/Web/Progressive_web_apps) support is planned. In the mean time you can use an extension like [Progressive Web Apps for Firefox](https://addons.mozilla.org/en-US/firefox/addon/pwas-for-firefox) to achieve a similar experience.
+**A:** Kind of, [find out more here.](Usage-‐-Softphone#installation)
 
 **Q:** What motivated the initial development of DisPhone?  
-**A:** The desire to replace comparably complex setups for dialling in Discord voice chat. Such setups typically utilise a second Discord instance along with software like Voicemeeter, Virtual Audio Cables and sometimes a Virtual Machine.
+**A:** The desire to replace comparably complex setups for dialing in Discord voice chat. Such setups typically utilise a second Discord instance along with software like Voicemeeter, Virtual Audio Cables and sometimes a Virtual Machine.
 
 **\* Discord is trademark of Discord Inc. DisPhone.com is not affiliated with or endorsed by Discord Inc.**
