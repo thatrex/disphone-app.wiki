@@ -1,9 +1,9 @@
 > [!WARNING]  
 > **Hardened browsers are known to cause issues!** Please use DisPhone with vanilla [Firefox](https://www.mozilla.org/en-US/firefox/new/) or [Chrome](https://www.google.com/chrome/).
 
-This page goes over how to acquire the details to use DisPhone's Discord Dialer feature. Before you start checkout the differences between a Discord [user](#discord-user-dialer) and [bot](#discord-bot-dialer) dialer.
+This page goes over how to acquire the details to use DisPhone's Discord Dialer feature. Before you start checkout the differences between a Discord [user](#user-dialer) and [bot](#bot-dialer) dialer.
 
-# Discord (User) Dialer
+# User Dialer
 
 ## Pros & Cons
 
@@ -14,7 +14,7 @@ This page goes over how to acquire the details to use DisPhone's Discord Dialer 
 
 ## Acquiring Your User ID
 
-Please refer to the following from Discord's support article:
+Refer to the following from Discord's support article:
 
 1. [How to Enable Developer Mode](https://support.discord.com/hc/en-us/articles/206346498#h_01HRSTXPS5CRSRTWYCGPHZQ37H)
 2. [How to find a User ID number](https://support.discord.com/hc/en-us/articles/206346498#h_01HRSTXPS5H5D7JBY2QKKPVKNA)
@@ -33,6 +33,9 @@ Please refer to the following from Discord's support article:
 
 <!-- prettier-ignore-start -->
 
+<details>
+<summary><b>Instructions</b></summary>
+
 1. Using a desktop web browser, login to the alt account you want to use as your dialer account. If you don't have an alt, make one.
 2. Once logged in, open the browser dev tools by pressing <kbd>CTRL</kbd> + <kbd>SHIFT</kbd> + <kbd>I</kbd>.
 3. In the dev tools tab bar select **Console**.
@@ -44,9 +47,11 @@ Please refer to the following from Discord's support article:
     ```
 6. Copy the logged value (the account token).
 
+</details>
+
 <!-- prettier-ignore-end -->
 
-# Discord (Bot) Dialer
+# Bot Dialer
 
 ## Pros & Cons
 
@@ -68,7 +73,8 @@ As you are using a bot account you can use your Discord Username. **Not Display 
 
 ## Inviting Your Bot
 
-**_Accompanying screenshots found below._**
+<details>
+<summary><b>Instructions</b></summary>
 
 1. Go to https://discord.com/developers/applications.
 2. In the sidebar navigate to **Installation**.
@@ -77,6 +83,8 @@ As you are using a bot account you can use your Discord Username. **Not Display 
 5. Under **Default Install Settings > Guild Install > Permissions** add **Connect** and **Speak**.
 6. Save Changes.
 7. Copy the install link, then access it via your browser or Discord.
+
+</details>
 
 <details>
 <summary><b>Screenshot</b></summary>
