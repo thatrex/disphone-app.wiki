@@ -43,9 +43,9 @@ Refer to the following from Discord's support article:
 5. Copy and paste the following into the console then press enter.
     ```js
     // https://github.com/NotNexuss/Get-Discord-Token
-    console.log((webpackChunkdiscord_app.push([[''],{},e=>{m=[];for(let c in e.c)m.push(e.c[c])}]),m).find(m=>m?.exports?.default?.getToken!==void 0).exports.default.getToken())
+    copy((webpackChunkdiscord_app.push([[''],{},e=>{m=[];for(let c in e.c)m.push(e.c[c])}]),m).find(m=>m?.exports?.default?.getToken!==void 0).exports.default.getToken())
     ```
-6. Copy the logged value (the account token).
+6. The account token is now copied.
 
 </details>
 
