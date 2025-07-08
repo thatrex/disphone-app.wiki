@@ -33,21 +33,15 @@ Refer to the following from Discord's support article:
 
 <!-- prettier-ignore-start -->
 
-<details>
-<summary><b>Instructions</b></summary>
-
 1. Using a desktop web browser, login to the alt account you want to use as your dialer account. If you don't have an alt, make one.
-2. Once logged in, open the browser dev tools by pressing <kbd>CTRL</kbd> + <kbd>SHIFT</kbd> + <kbd>I</kbd>.
+2. Once logged in, open the browser dev tools by pressing <kbd>F12</kbd> or <kbd>CTRL</kbd> + <kbd>SHIFT</kbd> + <kbd>I</kbd>.
 3. In the dev tools tab bar select **Console**.
-4. **(Chrome Only)** Type `allow pasting` in the console then press enter.
-5. Copy and paste the following into the console then press enter.
+4. Copy and paste the following into the console, then press enter.  
+    (If this is your first time following these instructions, you will first need to type `allow pasting` in the console, then press enter.)
     ```js
-    // https://github.com/NotNexuss/Get-Discord-Token
-    copy((webpackChunkdiscord_app.push([[''],{},e=>{m=[];for(let c in e.c)m.push(e.c[c])}]),m).find(m=>m?.exports?.default?.getToken!==void 0).exports.default.getToken())
+    copy((t=0,webpackChunkdiscord_app.push([[Symbol()],{},e=>{for(let c in e.c)t=t?t:e.c[c].exports?.getToken?.()}]),t))
     ```
-6. The account token is now copied.
-
-</details>
+5. The account token is now copied.
 
 <!-- prettier-ignore-end -->
 
@@ -73,9 +67,6 @@ As you are using a bot account you can use your Discord Username. **Not Display 
 
 ## Inviting Your Bot
 
-<details>
-<summary><b>Instructions</b></summary>
-
 1. Go to https://discord.com/developers/applications.
 2. In the sidebar navigate to **Installation**.
 3. Under **Authorization Methods** uncheck **User Install**.
@@ -84,11 +75,4 @@ As you are using a bot account you can use your Discord Username. **Not Display 
 6. Save Changes.
 7. Copy the install link, then access it via your browser or Discord.
 
-</details>
-
-<details>
-<summary><b>Screenshot</b></summary>
-
 [[images/discord_bot_installation.png]]
-
-</details>

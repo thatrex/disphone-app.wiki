@@ -25,14 +25,17 @@ javascript:void(open('https://disphone.com/app','_blank','width=1000,height=294,
 Common **P**roblems, possible **I**ssues and maybe **S**olutions.
 
 **P:** Softphone profile Failed.  
-**I:** Server is invalid.  
-**I:** Your IP is blocked.  
-**S:** Ensure your IP is unblocked and server is correct.
+**I:** Server is invalid; Your IP is blocked.  
+**S:** Ensure your IP is not blocked and server is correct.
 
-**P:** Softphone profile Connected (not Registered); Calls fail immediately with `401 Unauthorised`.  
+**P:** Softphone profile is Connected (not Registered.); Calls fail immediately with `401 Unauthorised`.  
 **I:** Your username or password do not match.  
 **S:** Ensure your password and username is correct.
 
 **P:** Calls fail immediately with `488 Not acceptable here`.  
 **I:** The extension you are using is not correctly configured for WebRTC.  
 **S:** Ensure you are using a WebRTC compatible extension. Contact your PBX admin for more information.
+
+**P:** Calls connect, but no media is transmitted.  
+**I:** Media failed to establish.  
+**S:** Depending on your network you may need a [STUN](https://developer.mozilla.org/en-US/docs/Glossary/STUN). You can try entering `stun.l.google.com:19302` into **STUN Server** under **Setttings > Softphone > Expert Settings** then refresh, otherwise contact your PBX admin.
