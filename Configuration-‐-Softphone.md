@@ -1,7 +1,7 @@
 > [!WARNING]  
-> **Hardened browsers are known to cause issues!** Please use DisPhone with vanilla [Firefox](https://www.mozilla.org/en-US/firefox/new/) or [Chrome](https://www.google.com/chrome/).
+> **Hardened browsers are known to cause issues!** Please use Disphone with vanilla [Firefox](https://www.mozilla.org/en-US/firefox/new/) or [Chrome](https://www.google.com/chrome/).
 
 > [!IMPORTANT]  
-> **Normal SIP credentials** (like used with [microsip](https://www.microsip.org/) and most other softphones) **will not work with DisPhone!**
+> **Normal SIP credentials** (like used with [microsip](https://www.microsip.org/) and most other softphones) **will not work with Disphone!**
 
 Contact your PBX Administrator to set you up with a WebRTC extension. [Instructions on setting up WebRTC extensions can be found here](Configuration-‐-PBX).

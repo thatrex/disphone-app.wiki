@@ -1,7 +1,7 @@
 > [!NOTE]  
 > **If you don't manage a PBX you should ignore this page.**
 
-This page goes over how to configure your PBX for DisPhone (and other WebRTC softphones.)
+This page goes over how to configure your PBX for Disphone (and other WebRTC softphones.)
 
 # [FreePBX](https://freepbx.org/)
 

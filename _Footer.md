@@ -1,7 +1,7 @@
 <div align="center">
 
-[**💬 Discuss**](https://github.com/ThatRex/DisPhone.com/discussions) • [**💸 Donate**](http://donate.disphone.com/) • [**🐛 Report a Bug**](https://github.com/ThatRex/DisPhone.com/issues/new/choose) • [**💡 Suggest a Feature**](https://github.com/ThatRex/DisPhone.com/issues/new/choose)
+### [💬 DISCUSS](https://github.com/thatrex/disphone-app/discussions) • [🚩 OPEN AN ISSUE](https://github.com/thatrex/disphone-app/issues/new/choose) • [🪙 LEAVE A TIP](https://ko-fi.com/thatrex)
 
-Proudly brought to you by [RexsLab.com](https://rexslab.com).
+###### A [REX'S LAB](https://rexslab.com) PROJECT
 
 </div>

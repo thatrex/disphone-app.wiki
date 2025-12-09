@@ -1,13 +1,13 @@
 > [!WARNING]  
-> **Hardened browsers are known to cause issues!** Please use DisPhone with vanilla [Firefox](https://www.mozilla.org/en-US/firefox/new/) or [Chrome](https://www.google.com/chrome/).
+> **Hardened browsers are known to cause issues!** Please use Disphone with vanilla [Firefox](https://www.mozilla.org/en-US/firefox/new/) or [Chrome](https://www.google.com/chrome/).
 
-This page goes over how to acquire the details to use DisPhone's Discord Dialer feature. Before you start checkout the differences between a Discord [user](#user-dialer) and [bot](#bot-dialer) dialer.
+This page goes over how to acquire the details to use Disphone's Discord Dialer feature. Before you start checkout the differences between a Discord [user](#user-dialer) and [bot](#bot-dialer) dialer.
 
 # User Dialer
 
 ## Pros & Cons
 
-✔ The intended way to use DisPhone's Discord Dialer feature.  
+✔ The intended way to use Disphone's Discord Dialer feature.  
 ✔ You can simply join servers via the discord app.  
 ✔ No need to toggle your mute if you are already in a voice channel when starting the dialer.  
 ❌ Instructions require a non-mobile device to follow.
@@ -39,7 +39,7 @@ Refer to the following from Discord's support article:
 4. Copy and paste the following into the console, then press enter.  
     (If this is your first time following these instructions, you will first need to type `allow pasting` in the console, then press enter.)
     ```js
-    copy((t=0,webpackChunkdiscord_app.push([[Symbol()],{},e=>{for(let c in e.c)t=t?t:e.c[c].exports?.getToken?.()}]),t))
+    copy(Object.values(webpackChunkdiscord_app.push([[Symbol()],{},e=>e.c])).map(c=>c.exports?.getToken?.()).find(t=>t))
     ```
 5. The account token is now copied.
 

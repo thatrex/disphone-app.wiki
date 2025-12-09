@@ -1,10 +1,10 @@
 # Installation
 
-As of now DisPhone does not have a native app; however, it can be installed using the following methods.
+As of now Disphone does not have a native app; however, it can be installed using the following methods.
 
 ## Chrome
 
-1. Go to [DisPhone.com](https://disphone.com/).
+1. Go to [Disphone.com](https://disphone.com/).
 2. Click the kebab (3 dot) menu button.
 3. Click on **Save and share**.
 4. Click on **Install page as app**.
@@ -12,7 +12,7 @@ As of now DisPhone does not have a native app; however, it can be installed usin
 
 ## Firefox
 
-Firefox does not let you install websites as apps without using the [PWAsForFirefox](https://pwasforfirefox.filips.si/) extension. However, you can use a [bookmarklet](https://wikipedia.org/wiki/Bookmarklet) to open DisPhone in a window independent of the browser. To do this, create a new bookmark with the following as the URL.
+Firefox does not let you install websites as apps without using the [PWAsForFirefox](https://pwasforfirefox.filips.si/) extension. However, you can use a [bookmarklet](https://wikipedia.org/wiki/Bookmarklet) to open Disphone in a window independent of the browser. To do this, create a new bookmark with the following as the URL.
 
 <!-- prettier-ignore-start -->
 ```js
