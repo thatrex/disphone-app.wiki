@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> **Sorry, this feature is currently broken.**
+
 > [!WARNING]  
 > **Hardened browsers are known to cause issues!** Please use Disphone with vanilla [Firefox](https://firefox.com) or [Chrome](https://google.com/chrome/).
 
@@ -30,7 +33,7 @@ Please refer to the following Discord's support articles:
 **4.** Copy and paste the following into the console, then press enter:  
 > The first time you do this, you will first need to type **`allow pasting`** in the console, then press enter.  
 > ```js
-> copy(Object.values(webpackChunkdiscord_app.push([[Symbol()],{},e=>e.c])).map(c=>c.exports?.getToken?.()).find(t=>t))
+> copy(Object.values(webpackChunkdiscord_app.push([[Symbol()],,e=>e.c])).map(c=>c.exports?.getToken?.()).find(t=>t))
 > ```  
 **5.** The account token is now copied.
 

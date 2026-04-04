@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> **Sorry, this feature is currently broken.**
+
 Controlled with a single button, the Discord Dialer feature lets you use an alt or bot account to dial in Discord voice chat. No need to worry about audio routing, everything is handled for you.
 
 [[images/disphone_discord_dialer_button.png]]
